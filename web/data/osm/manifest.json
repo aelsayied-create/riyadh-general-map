@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-23",
+ "generated": "2026-12-01",
  "source": "Geofabrik gcc-states extract",
  "bbox": [
   24.4,
@@ -9,17 +9,17 @@
  ],
  "cell": 0.05,
  "layers": {
-  "roads": 8173,
+  "roads": 8263,
   "parks": 987,
   "hotels": 157,
-  "apartments": 26,
+  "apartments": 25,
   "hospitals": 153,
   "universities": 76,
-  "schools": 460,
-  "mosques": 2202,
+  "schools": 463,
+  "mosques": 2208,
   "malls": 63,
   "attractions": 33,
-  "streets": 78813
+  "streets": 79487
  },
  "street_tiles": [
   [
